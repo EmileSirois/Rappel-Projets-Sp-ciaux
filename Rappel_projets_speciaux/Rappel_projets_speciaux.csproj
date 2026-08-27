@@ -8,4 +8,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="nhl-logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="nhl-logo.png" />
+  </ItemGroup>
+
 </Project>
