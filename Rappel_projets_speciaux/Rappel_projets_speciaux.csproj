@@ -16,4 +16,8 @@
     <Resource Include="nhl-logo.png" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="Rappel_projets_speciaux.csproj.user" />
+  </ItemGroup>
+
 </Project>

@@ -1,0 +1,24 @@
+<Project>
+  <!-- Crée le dossier des exe AVANT le link -->
+  <Target Name="EnsureExeDir" BeforeTargets="Link"
+          Condition="'$(ConfigurationType)'=='Application'">
+    <MakeDir Directories="$(ExeRoot)" />
+  </Target>
+
+  <!-- Force l'emplacement du .exe (option #1: le linker écrit directement là) -->
+  <ItemDefinitionGroup Condition="'$(ConfigurationType)'=='Application'">
+    <Link>
+      <OutputFile>$(ExeRoot)$(TargetFileName)</OutputFile>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <!-- Le débogueur lance le bon exe -->
+  <PropertyGroup Condition="'$(ConfigurationType)'=='Application'">
+    <LocalDebuggerCommand>$(ExeRoot)$(TargetFileName)</LocalDebuggerCommand>
+    <LocalDebuggerWorkingDirectory>$(ExeRoot)</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+
+    <Target Name="HideFilesFolder" AfterTargets="Build">
+    <Exec Command='attrib +h "$(BuildRoot)$(FilesFolder)"' IgnoreExitCode="true" />
+  </Target>
+</Project>

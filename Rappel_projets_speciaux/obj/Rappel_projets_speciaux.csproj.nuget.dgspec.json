@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\2005e\\Projet Spécieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj": {}
+    "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj": {}
   },
   "projects": {
-    "C:\\Users\\2005e\\Projet Spécieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj": {
+    "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\2005e\\Projet Spécieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
+        "projectUniqueName": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
         "projectName": "Rappel_projets_speciaux",
-        "projectPath": "C:\\Users\\2005e\\Projet Spécieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
-        "packagesPath": "C:\\Users\\2005e\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\2005e\\Projet Spécieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\obj\\",
+        "projectPath": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
+        "packagesPath": "C:\\Users\\carey\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\2005e\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\carey\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

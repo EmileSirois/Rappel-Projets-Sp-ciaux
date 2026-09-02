@@ -1,0 +1,6816 @@
+﻿{
+  "source": "NHL Web API current roster endpoint: https://api-web.nhle.com/v1/roster/{team}/current",
+  "generatedAtUtc": "2026-08-26T19:38:14Z",
+  "teams": [
+    {
+      "conference": "Western",
+      "city": "Anaheim",
+      "abbreviation": "ANA",
+      "players": [
+        {
+          "nhlPlayerId": 8481605,
+          "fullName": "Jackson LaCombe",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475324,
+          "fullName": "Nick Jensen",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483482,
+          "fullName": "Tristan Luneau",
+          "number": 67,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484262,
+          "fullName": "Travis Mitchell",
+          "number": 34,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483490,
+          "fullName": "Pavel Mintyukov",
+          "number": 98,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482731,
+          "fullName": "Tyson Hinds",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478366,
+          "fullName": "Frank Vatrano",
+          "number": 77,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484853,
+          "fullName": "Herman Traff",
+          "number": 87,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484238,
+          "fullName": "Anton Wahlberg",
+          "number": 24,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481563,
+          "fullName": "Drew Helleson",
+          "number": 14,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485512,
+          "fullName": "Tim Washe",
+          "number": 42,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484391,
+          "fullName": "Damian Clara",
+          "number": 68,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476316,
+          "fullName": "Laurent Brossoit",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480843,
+          "fullName": "Lukas Dostal",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483898,
+          "fullName": "Tomas Suchanek",
+          "number": 78,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8478024,
+          "fullName": "Ville Husso",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480808,
+          "fullName": "Jett Woo",
+          "number": 37,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481461,
+          "fullName": "Corey Schueneman",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482178,
+          "fullName": "Ian Moore",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484395,
+          "fullName": "Konnor Smith",
+          "number": 63,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483521,
+          "fullName": "Noah Warren",
+          "number": 47,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484859,
+          "fullName": "Stian Solberg",
+          "number": 50,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478873,
+          "fullName": "Troy Terry",
+          "number": 19,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480468,
+          "fullName": "James Hamblin",
+          "number": 38,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478421,
+          "fullName": "A.J. Greer",
+          "number": 18,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8473986,
+          "fullName": "Alex Killorn",
+          "number": 17,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8475184,
+          "fullName": "Chris Kreider",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8486052,
+          "fullName": "Nikita Klepov",
+          "number": 40,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475798,
+          "fullName": "Mikael Granlund",
+          "number": 64,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481538,
+          "fullName": "Judd Caulfield",
+          "number": 28,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484153,
+          "fullName": "Leo Carlsson",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482118,
+          "fullName": "Sam Colangelo",
+          "number": 12,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483444,
+          "fullName": "Nathan Gaucher",
+          "number": 41,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482081,
+          "fullName": "Sean Farrell",
+          "number": 59,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480068,
+          "fullName": "Ryan Poehling",
+          "number": 25,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484216,
+          "fullName": "Coulson Pitre",
+          "number": 60,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484867,
+          "fullName": "Ethan Procyszyn",
+          "number": 58,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484396,
+          "fullName": "Yegor Sidorov",
+          "number": 57,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484762,
+          "fullName": "Beckett Sennecke",
+          "number": 45,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484767,
+          "fullName": "Lucas Pettersson",
+          "number": 52,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485400,
+          "fullName": "Roger McQueen",
+          "number": 95,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482408,
+          "fullName": "Jeff Malott",
+          "number": 39,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484201,
+          "fullName": "Nico Myatovic",
+          "number": 48,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8486072,
+          "fullName": "Marcus Nordmark",
+          "number": 43,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481754,
+          "fullName": "Nikita Nesterenko",
+          "number": 13,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Anaheim Ducks",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Boston",
+      "abbreviation": "BOS",
+      "players": [
+        {
+          "nhlPlayerId": 8481679,
+          "fullName": "Maxence Guenette",
+          "number": 38,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477365,
+          "fullName": "Connor Clifton",
+          "number": 75,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480887,
+          "fullName": "Jordan Harris",
+          "number": 43,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480035,
+          "fullName": "Henri Jokiharju",
+          "number": 20,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485072,
+          "fullName": "Loke Johansson",
+          "number": 86,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478401,
+          "fullName": "Pavel Zacha",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482868,
+          "fullName": "Kalle Vaisanen",
+          "number": 79,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481219,
+          "fullName": "Jonathan Aspirot",
+          "number": 45,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483017,
+          "fullName": "Frederic Brunet",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478840,
+          "fullName": "Will Borgen",
+          "number": 17,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476854,
+          "fullName": "Hampus Lindholm",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8486148,
+          "fullName": "Max Lundgren",
+          "number": 80,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480022,
+          "fullName": "Michael DiPietro",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480238,
+          "fullName": "Jiri Patera",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485538,
+          "fullName": "Simon Zajicek",
+          "number": 85,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480280,
+          "fullName": "Jeremy Swayman",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479325,
+          "fullName": "Charlie McAvoy",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482511,
+          "fullName": "Mason Lohrei",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482399,
+          "fullName": "Billy Sweezey",
+          "number": 58,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483654,
+          "fullName": "Luke Cavallin",
+          "number": 60,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477507,
+          "fullName": "Nikita Zadorov",
+          "number": 91,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483531,
+          "fullName": "Brian Halonen",
+          "number": 48,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485395,
+          "fullName": "James Hagens",
+          "number": 44,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483930,
+          "fullName": "Ivan Ivan",
+          "number": 49,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480355,
+          "fullName": "Mark Kastelic",
+          "number": 47,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479661,
+          "fullName": "Tanner Jeannot",
+          "number": 84,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482213,
+          "fullName": "Riley Duran",
+          "number": 62,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484583,
+          "fullName": "Attilio Biasca",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479591,
+          "fullName": "Michael Eyssimont",
+          "number": 81,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479987,
+          "fullName": "Morgan Geekie",
+          "number": 39,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476867,
+          "fullName": "Brendan Gaunce",
+          "number": 50,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482177,
+          "fullName": "Marat Khusnutdinov",
+          "number": 92,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477956,
+          "fullName": "David Pastrnak",
+          "number": 88,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481817,
+          "fullName": "Navrin Mutter",
+          "number": 74,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482175,
+          "fullName": "JJ Peterka",
+          "number": 10,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482634,
+          "fullName": "Alex Steeves",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482117,
+          "fullName": "Lukas Reichel",
+          "number": 76,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477496,
+          "fullName": "Elias Lindholm",
+          "number": 28,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476374,
+          "fullName": "Sean Kuraly",
+          "number": 52,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483704,
+          "fullName": "Dans Locmelis",
+          "number": 56,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479999,
+          "fullName": "Casey Mittelstadt",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483489,
+          "fullName": "Fraser Minten",
+          "number": 93,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Boston Bruins",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Buffalo",
+      "abbreviation": "BUF",
+      "players": [
+        {
+          "nhlPlayerId": 8483732,
+          "fullName": "Vsevolod Komarov",
+          "number": 76,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481564,
+          "fullName": "Ryan Johnson",
+          "number": 33,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485404,
+          "fullName": "Radim Mrtka",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484305,
+          "fullName": "Zach Metsa",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475722,
+          "fullName": "Jason Zucker",
+          "number": 17,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479420,
+          "fullName": "Tage Thompson",
+          "number": 72,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478502,
+          "fullName": "Dennis Gilbert",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480839,
+          "fullName": "Rasmus Dahlin",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482671,
+          "fullName": "Owen Power",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480045,
+          "fullName": "Ukko-Pekka Luukkonen",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483475,
+          "fullName": "Topias Leinonen",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484218,
+          "fullName": "Scott Ratzlaff",
+          "number": 34,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479312,
+          "fullName": "Alex Lyon",
+          "number": 34,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480807,
+          "fullName": "Mattias Samuelsson",
+          "number": 23,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480056,
+          "fullName": "Jack Rathbone",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481551,
+          "fullName": "Colten Ellis",
+          "number": 92,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479982,
+          "fullName": "Conor Timmins",
+          "number": 21,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477839,
+          "fullName": "Conor Sheary",
+          "number": 43,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477419,
+          "fullName": "Mason Geertsen",
+          "number": 55,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483090,
+          "fullName": "Riley Fiddler-Schultz",
+          "number": 45,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482896,
+          "fullName": "Tyson Kozak",
+          "number": 48,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484797,
+          "fullName": "Konsta Helenius",
+          "number": 94,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475842,
+          "fullName": "Sam Carrick",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484145,
+          "fullName": "Zach Benson",
+          "number": 6,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482659,
+          "fullName": "Josh Doan",
+          "number": 91,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479941,
+          "fullName": "Justin Danforth",
+          "number": 15,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481522,
+          "fullName": "Peyton Krebs",
+          "number": 19,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480064,
+          "fullName": "Josh Norris",
+          "number": 9,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480292,
+          "fullName": "Carson Meyer",
+          "number": 49,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482097,
+          "fullName": "Jack Quinn",
+          "number": 22,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483500,
+          "fullName": "Noah Ostlund",
+          "number": 86,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482479,
+          "fullName": "Trevor Kuntar",
+          "number": 52,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483468,
+          "fullName": "Jiri Kulich",
+          "number": 20,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480802,
+          "fullName": "Ryan McLeod",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479359,
+          "fullName": "Beck Malenstyn",
+          "number": 29,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Buffalo Sabres",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Western",
+      "city": "Calgary",
+      "abbreviation": "CGY",
+      "players": [
+        {
+          "nhlPlayerId": 8484150,
+          "fullName": "Hunter Brzustewicz",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480860,
+          "fullName": "Kevin Bahl",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482165,
+          "fullName": "Yan Kuznetsov",
+          "number": 37,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477810,
+          "fullName": "Joel Hanley",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484234,
+          "fullName": "Aydar Suniev",
+          "number": 36,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482766,
+          "fullName": "William Stromgren",
+          "number": 65,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482074,
+          "fullName": "Connor Zary",
+          "number": 47,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484958,
+          "fullName": "Maxim Tsyplakov",
+          "number": 72,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478136,
+          "fullName": "Jake Middleton",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482445,
+          "fullName": "Devin Cooley",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483709,
+          "fullName": "Abram Wiebe",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481692,
+          "fullName": "Dustin Wolf",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482949,
+          "fullName": "Arsenii Sergeev",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481167,
+          "fullName": "Brayden Pachal",
+          "number": 94,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483495,
+          "fullName": "Simon Nemec",
+          "number": 71,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480727,
+          "fullName": "Zach Whitecloud",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484768,
+          "fullName": "Zayne Parekh",
+          "number": 19,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484860,
+          "fullName": "Matvei Gridin",
+          "number": 92,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480028,
+          "fullName": "Morgan Frost",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484180,
+          "fullName": "Samuel Honzek",
+          "number": 29,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8486056,
+          "fullName": "Tyson Gross",
+          "number": 39,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484782,
+          "fullName": "Andrew Basha",
+          "number": 49,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8474150,
+          "fullName": "Mikael Backlund",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480797,
+          "fullName": "Joel Farabee",
+          "number": 86,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482679,
+          "fullName": "Matt Coronato",
+          "number": 27,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476456,
+          "fullName": "Jonathan Huberdeau",
+          "number": 10,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481028,
+          "fullName": "Martin Pospisil",
+          "number": 76,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484821,
+          "fullName": "Sam Morton",
+          "number": 45,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476458,
+          "fullName": "Ryan Strome",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481068,
+          "fullName": "Yegor Sharangovich",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480259,
+          "fullName": "Ben Jones",
+          "number": 64,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478211,
+          "fullName": "Dryden Hunt",
+          "number": 15,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483609,
+          "fullName": "Adam Klapka",
+          "number": 43,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482209,
+          "fullName": "Rory Kerins",
+          "number": 6,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Calgary Flames",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Carolina",
+      "abbreviation": "CAR",
+      "players": [
+        {
+          "nhlPlayerId": 8482860,
+          "fullName": "Aleksi Heimosalmi",
+          "number": 47,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476906,
+          "fullName": "Shayne Gostisbehere",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482888,
+          "fullName": "Bryce Montgomery",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480817,
+          "fullName": "K\u0027Andre Miller",
+          "number": 19,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484392,
+          "fullName": "Felix Unger Sorum",
+          "number": 36,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483519,
+          "fullName": "Gleb Trikozov",
+          "number": 73,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478970,
+          "fullName": "Jalen Chatfield",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484781,
+          "fullName": "Dominik Badinka",
+          "number": 67,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484440,
+          "fullName": "Ruslan Khazheyev",
+          "number": 80,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483548,
+          "fullName": "Brandon Bussi",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479313,
+          "fullName": "Zach Sawchenko",
+          "number": 36,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481611,
+          "fullName": "Pyotr Kochetkov",
+          "number": 52,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482187,
+          "fullName": "Ronan Seeley",
+          "number": 91,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482911,
+          "fullName": "Joel Nystrom",
+          "number": 64,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480336,
+          "fullName": "Sean Walker",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476958,
+          "fullName": "Jaccob Slavin",
+          "number": 74,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480830,
+          "fullName": "Andrei Svechnikov",
+          "number": 37,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475791,
+          "fullName": "Taylor Hall",
+          "number": 71,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477940,
+          "fullName": "Nikolaj Ehlers",
+          "number": 27,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476873,
+          "fullName": "Mark Jankowski",
+          "number": 77,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484929,
+          "fullName": "Juha Jaaska",
+          "number": 54,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482809,
+          "fullName": "Jackson Blake",
+          "number": 53,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478427,
+          "fullName": "Sebastian Aho",
+          "number": 20,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475235,
+          "fullName": "Nicolas Deslauriers",
+          "number": 44,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477478,
+          "fullName": "William Carrier",
+          "number": 28,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485368,
+          "fullName": "Ivan Ryabkin",
+          "number": 49,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480762,
+          "fullName": "Eric Robinson",
+          "number": 50,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482702,
+          "fullName": "Logan Stankoven",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8473533,
+          "fullName": "Jordan Staal",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480829,
+          "fullName": "Jesperi Kotkaniemi",
+          "number": 82,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482093,
+          "fullName": "Seth Jarvis",
+          "number": 24,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484203,
+          "fullName": "Bradly Nadeau",
+          "number": 29,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476921,
+          "fullName": "Jordan Martinook",
+          "number": 48,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Carolina Hurricanes",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Western",
+      "city": "Chicago",
+      "abbreviation": "CHI",
+      "players": [
+        {
+          "nhlPlayerId": 8484761,
+          "fullName": "Marek Vanacker",
+          "number": 83,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476952,
+          "fullName": "Dominic Toninato",
+          "number": 25,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8474013,
+          "fullName": "Ian Cole",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481524,
+          "fullName": "Bowen Byram",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482062,
+          "fullName": "Cole Smith",
+          "number": 22,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482172,
+          "fullName": "Landon Slaggert",
+          "number": 84,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476882,
+          "fullName": "Teuvo Teravainen",
+          "number": 86,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484858,
+          "fullName": "Anthony (AJ) Spellacy",
+          "number": 79,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482923,
+          "fullName": "Taige Harding",
+          "number": 47,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482123,
+          "fullName": "Drew Commesso",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485729,
+          "fullName": "Stanislav Berezhnoy",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482821,
+          "fullName": "Arvid Soderblom",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481519,
+          "fullName": "Spencer Knight",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484783,
+          "fullName": "Artyom Levshunov",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482176,
+          "fullName": "Wyatt Kaiser",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481568,
+          "fullName": "Alex Vlasic",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483506,
+          "fullName": "Sam Rinzel",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485391,
+          "fullName": "Anton Frondell",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484400,
+          "fullName": "Jiri Felcman",
+          "number": 75,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478413,
+          "fullName": "Jordan Greenway",
+          "number": 12,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483450,
+          "fullName": "Ryan Greene",
+          "number": 20,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477479,
+          "fullName": "Tyler Bertuzzi",
+          "number": 59,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484144,
+          "fullName": "Connor Bedard",
+          "number": 98,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477987,
+          "fullName": "Ryan Donato",
+          "number": 8,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484793,
+          "fullName": "Sacha Boisvert",
+          "number": 90,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483453,
+          "fullName": "Gavin Hayes",
+          "number": 92,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484197,
+          "fullName": "Oliver Moore",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484195,
+          "fullName": "Martin Misiak",
+          "number": 68,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483677,
+          "fullName": "Samuel Savoie",
+          "number": 67,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483493,
+          "fullName": "Frank Nazar",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484185,
+          "fullName": "Nick Lardis",
+          "number": 76,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8474141,
+          "fullName": "Patrick Kane",
+          "number": 88,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478233,
+          "fullName": "Andrew Mangiapane",
+          "number": 26,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483480,
+          "fullName": "Paul Ludwinski",
+          "number": 90,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Chicago Blackhawks",
+      "division": "Central"
+    },
+    {
+      "conference": "Western",
+      "city": "Colorado",
+      "abbreviation": "COL",
+      "players": [
+        {
+          "nhlPlayerId": 8476967,
+          "fullName": "Brett Kulak",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480069,
+          "fullName": "Cale Makar",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484258,
+          "fullName": "Sam Malinski",
+          "number": 70,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482676,
+          "fullName": "Sean Behrens",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8470613,
+          "fullName": "Brent Burns",
+          "number": 84,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482942,
+          "fullName": "Alex Gagne",
+          "number": 45,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476312,
+          "fullName": "Josh Manson",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478406,
+          "fullName": "Mackenzie Blackwood",
+          "number": 39,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481529,
+          "fullName": "Trent Miner",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475809,
+          "fullName": "Scott Wedgewood",
+          "number": 41,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479387,
+          "fullName": "Keaton Middleton",
+          "number": 67,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478038,
+          "fullName": "Devon Toews",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484556,
+          "fullName": "Saige Weinstein",
+          "number": 89,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476455,
+          "fullName": "Gabriel Landeskog",
+          "number": 92,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477476,
+          "fullName": "Artturi Lehkonen",
+          "number": 62,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477492,
+          "fullName": "Nathan MacKinnon",
+          "number": 29,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484149,
+          "fullName": "Gavin Brindley",
+          "number": 54,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475172,
+          "fullName": "Nazem Kadri",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480448,
+          "fullName": "Parker Kelly",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482953,
+          "fullName": "Taylor Makar",
+          "number": 16,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485105,
+          "fullName": "Nikita Prishchepov",
+          "number": 85,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478462,
+          "fullName": "Nicolas Roy",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483569,
+          "fullName": "Wyatt Aamodt",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480039,
+          "fullName": "Martin Necas",
+          "number": 88,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475754,
+          "fullName": "Brock Nelson",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481186,
+          "fullName": "Logan O\u0027Connor",
+          "number": 25,
+          "positionCode": "R"
+        }
+      ],
+      "name": "Colorado Avalanche",
+      "division": "Central"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Columbus",
+      "abbreviation": "CBJ",
+      "players": [
+        {
+          "nhlPlayerId": 8475790,
+          "fullName": "Erik Gudbranson",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479371,
+          "fullName": "Dante Fabbro",
+          "number": 15,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484777,
+          "fullName": "Luca Marrelli",
+          "number": 54,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485472,
+          "fullName": "Caleb MacDonald",
+          "number": 95,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484808,
+          "fullName": "Charlie Elick",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477425,
+          "fullName": "Miles Wood",
+          "number": 11,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485469,
+          "fullName": "Jack Williams",
+          "number": 92,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481161,
+          "fullName": "Jake Christiansen",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482678,
+          "fullName": "Corson Ceulemans",
+          "number": 74,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483485,
+          "fullName": "Denton Mateychuk",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482982,
+          "fullName": "Jet Greaves",
+          "number": 73,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484997,
+          "fullName": "Evan Gardner",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8478007,
+          "fullName": "Elvis Merzlikins",
+          "number": 90,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483869,
+          "fullName": "Nolan Lalonde",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477831,
+          "fullName": "Pheonix Copley",
+          "number": 29,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482692,
+          "fullName": "Guillaume Richard",
+          "number": 84,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478500,
+          "fullName": "Ivan Provorov",
+          "number": 9,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478460,
+          "fullName": "Zach Werenski",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476923,
+          "fullName": "Damon Severson",
+          "number": 78,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484472,
+          "fullName": "Oiva Keskinen",
+          "number": 20,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482660,
+          "fullName": "Kent Johnson",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480806,
+          "fullName": "Isac LundestrÃ¶m",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479066,
+          "fullName": "Ryan Lomberg",
+          "number": 94,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478046,
+          "fullName": "Danton Heinen",
+          "number": 43,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483432,
+          "fullName": "Luca Del Bel Belluz",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475745,
+          "fullName": "Charlie Coyle",
+          "number": 3,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478856,
+          "fullName": "Conor Garland",
+          "number": 83,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483688,
+          "fullName": "Jordan Dumais",
+          "number": 22,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482744,
+          "fullName": "James Malatesta",
+          "number": 67,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482705,
+          "fullName": "Cole Sillinger",
+          "number": 4,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484214,
+          "fullName": "Luca Pinelli",
+          "number": 53,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481716,
+          "fullName": "Dmitri Voronkov",
+          "number": 10,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483538,
+          "fullName": "Owen Sillinger",
+          "number": 12,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479671,
+          "fullName": "Mathieu Olivier",
+          "number": 24,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482881,
+          "fullName": "Max McCue",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480893,
+          "fullName": "Kirill Marchenko",
+          "number": 86,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477501,
+          "fullName": "Valeri Nichushkin",
+          "number": 43,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477497,
+          "fullName": "Sean Monahan",
+          "number": 23,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Columbus Blue Jackets",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Western",
+      "city": "Dallas",
+      "abbreviation": "DAL",
+      "players": [
+        {
+          "nhlPlayerId": 8478476,
+          "fullName": "Kyle Capobianco",
+          "number": 20,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477335,
+          "fullName": "Kyle Burroughs",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481581,
+          "fullName": "Thomas Harley",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484822,
+          "fullName": "Luke Krys",
+          "number": 36,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480036,
+          "fullName": "Miro Heiskanen",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479351,
+          "fullName": "Sam Steel",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482214,
+          "fullName": "Artem Shlaine",
+          "number": 67,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8486126,
+          "fullName": "Jack Anderson",
+          "number": 40,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483425,
+          "fullName": "Lian Bichsel",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484146,
+          "fullName": "Tristan Bertucci",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476902,
+          "fullName": "Esa Lindell",
+          "number": 23,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477990,
+          "fullName": "Brandon Halverson",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479193,
+          "fullName": "Casey DeSmith",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479979,
+          "fullName": "Jake Oettinger",
+          "number": 29,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484442,
+          "fullName": "Arno Tiefensee",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482465,
+          "fullName": "RÃ©mi Poirier",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484194,
+          "fullName": "Aram Minnetian",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480878,
+          "fullName": "Nils Lundkvist",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485041,
+          "fullName": "Niilopekka Muhonen",
+          "number": 41,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484523,
+          "fullName": "Connor Punnett",
+          "number": 35,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474574,
+          "fullName": "Tyler Myers",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483514,
+          "fullName": "Matthew Seminoff",
+          "number": 43,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8486174,
+          "fullName": "Christian Fitzgerald",
+          "number": 52,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476889,
+          "fullName": "Radek Faksa",
+          "number": 12,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485691,
+          "fullName": "Jaxon Fuder",
+          "number": 48,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478449,
+          "fullName": "Roope Hintz",
+          "number": 24,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484796,
+          "fullName": "Emil Hemming",
+          "number": 39,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476278,
+          "fullName": "Colin Blackwell",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8473994,
+          "fullName": "Jamie Benn",
+          "number": 14,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480840,
+          "fullName": "Oskar BÃ¤ck",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482919,
+          "fullName": "Justin Ertel",
+          "number": 62,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8475168,
+          "fullName": "Matt Duchene",
+          "number": 95,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8486130,
+          "fullName": "Dylan Hryckowian",
+          "number": 46,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482690,
+          "fullName": "Ayrton Martino",
+          "number": 60,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484468,
+          "fullName": "Angus MacDonell",
+          "number": 47,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478420,
+          "fullName": "Mikko Rantanen",
+          "number": 96,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475794,
+          "fullName": "Tyler Seguin",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480027,
+          "fullName": "Jason Robertson",
+          "number": 21,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478888,
+          "fullName": "Cameron Hughes",
+          "number": 34,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484829,
+          "fullName": "Justin Hryckowian",
+          "number": 49,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484938,
+          "fullName": "Arttu Hyry",
+          "number": 25,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481641,
+          "fullName": "Joel Kiviranta",
+          "number": 22,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482740,
+          "fullName": "Wyatt Johnston",
+          "number": 53,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Dallas Stars",
+      "division": "Central"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Detroit",
+      "abbreviation": "DET",
+      "players": [
+        {
+          "nhlPlayerId": 8475279,
+          "fullName": "Ben Chiarot",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475753,
+          "fullName": "Justin Faulk",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481607,
+          "fullName": "Albert Johansson",
+          "number": 20,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482777,
+          "fullName": "Shai Buium",
+          "number": 22,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482078,
+          "fullName": "Lucas Raymond",
+          "number": 23,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479942,
+          "fullName": "Dominik Shine",
+          "number": 65,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480879,
+          "fullName": "Jacob Bernard-Docker",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476434,
+          "fullName": "John Gibson",
+          "number": 36,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481757,
+          "fullName": "Carter Gylander",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485545,
+          "fullName": "Michal Postava",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482171,
+          "fullName": "William Wallinder",
+          "number": 54,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478021,
+          "fullName": "William Lagesson",
+          "number": 84,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484223,
+          "fullName": "Axel Sandin-Pellikka",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481542,
+          "fullName": "Moritz Seider",
+          "number": 53,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477429,
+          "fullName": "Andrew Copp",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484160,
+          "fullName": "Nate Danielson",
+          "number": 29,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479337,
+          "fullName": "Alex DeBrincat",
+          "number": 93,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477456,
+          "fullName": "J.T. Compher",
+          "number": 37,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478891,
+          "fullName": "Mason Appleton",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484794,
+          "fullName": "Michael Brandsegg-NygÃ¥rd",
+          "number": 28,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483045,
+          "fullName": "Cameron Butler",
+          "number": 58,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481077,
+          "fullName": "John Leonard",
+          "number": 43,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482802,
+          "fullName": "Carter Mazur",
+          "number": 34,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479992,
+          "fullName": "Michael Rasmussen",
+          "number": 27,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477946,
+          "fullName": "Dylan Larkin",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480326,
+          "fullName": "Sheldon Dries",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484471,
+          "fullName": "Emmitt Finnie",
+          "number": 58,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483464,
+          "fullName": "Marco Kasper",
+          "number": 92,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Detroit Red Wings",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Western",
+      "city": "Edmonton",
+      "abbreviation": "EDM",
+      "players": [
+        {
+          "nhlPlayerId": 8480834,
+          "fullName": "Ty Emberson",
+          "number": 49,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475218,
+          "fullName": "Mattias Ekholm",
+          "number": 14,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482166,
+          "fullName": "Shakir Mukhamadullin",
+          "number": 85,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485509,
+          "fullName": "Atro Leppanen",
+          "number": 37,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477384,
+          "fullName": "Joshua Brown",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483847,
+          "fullName": "Brady Stonehouse",
+          "number": 41,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483100,
+          "fullName": "James Stefan",
+          "number": 70,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480803,
+          "fullName": "Evan Bouchard",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484139,
+          "fullName": "Beau Akey",
+          "number": 82,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476473,
+          "fullName": "Connor Murphy",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477465,
+          "fullName": "Tristan Jarry",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484455,
+          "fullName": "Nathaniel Day",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482221,
+          "fullName": "Devon Levi",
+          "number": 27,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483769,
+          "fullName": "Samuel Jonsson",
+          "number": 34,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475883,
+          "fullName": "Frederik Andersen",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481056,
+          "fullName": "Spencer Stastney",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478854,
+          "fullName": "Ryan Shea",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478013,
+          "fullName": "Jake Walman",
+          "number": 96,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479388,
+          "fullName": "Riley Stillman",
+          "number": 61,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483512,
+          "fullName": "Matt Savoie",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485511,
+          "fullName": "Quinn Hutson",
+          "number": 23,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483455,
+          "fullName": "Isaac Howard",
+          "number": 53,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477406,
+          "fullName": "Mattias Janmark",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475786,
+          "fullName": "Zach Hyman",
+          "number": 18,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479365,
+          "fullName": "Trent Frederic",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482703,
+          "fullName": "Colton Dach",
+          "number": 34,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484529,
+          "fullName": "Connor Clattenburg",
+          "number": 64,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477934,
+          "fullName": "Leon Draisaitl",
+          "number": 29,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477450,
+          "fullName": "Jason Dickinson",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479368,
+          "fullName": "Max Jones",
+          "number": 46,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476454,
+          "fullName": "Ryan Nugent-Hopkins",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485087,
+          "fullName": "William Nicholl",
+          "number": 56,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484509,
+          "fullName": "Josh Samanski",
+          "number": 81,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481617,
+          "fullName": "Vasily Podkolzin",
+          "number": 92,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8486161,
+          "fullName": "Owen Michaels",
+          "number": 27,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477953,
+          "fullName": "Kasperi Kapanen",
+          "number": 42,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478472,
+          "fullName": "Mathieu Joseph",
+          "number": 21,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478402,
+          "fullName": "Connor McDavid",
+          "number": 97,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482759,
+          "fullName": "Viljami Marjala",
+          "number": 57,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Edmonton Oilers",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Florida",
+      "abbreviation": "FLA",
+      "players": [
+        {
+          "nhlPlayerId": 8479578,
+          "fullName": "Casey Fitzgerald",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477932,
+          "fullName": "Aaron Ekblad",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478055,
+          "fullName": "Gustav Forsling",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484933,
+          "fullName": "Mikulas Hovorka",
+          "number": 96,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475462,
+          "fullName": "Radko Gudas",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477409,
+          "fullName": "Carter Verhaeghe",
+          "number": 23,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479314,
+          "fullName": "Matthew Tkachuk",
+          "number": 19,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483771,
+          "fullName": "Sandis Vilmanis",
+          "number": 95,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484304,
+          "fullName": "Uvis Balinskis",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483687,
+          "fullName": "Marek Alscher",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483712,
+          "fullName": "Ludvig Jansson",
+          "number": 54,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484900,
+          "fullName": "Cooper Black",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485004,
+          "fullName": "Matvei Shuravin",
+          "number": 76,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482914,
+          "fullName": "Kirill Gerasimyuk",
+          "number": 80,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481033,
+          "fullName": "Akira Schmid",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8474593,
+          "fullName": "Jacob Markstrom",
+          "number": 25,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475179,
+          "fullName": "Dmitry Kulikov",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477495,
+          "fullName": "Seth Jones",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478859,
+          "fullName": "Niko Mikkola",
+          "number": 77,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482131,
+          "fullName": "Donovan Sebrango",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475755,
+          "fullName": "Alexander Petrovic",
+          "number": 36,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480025,
+          "fullName": "MacKenzie Entwistle",
+          "number": 44,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8474189,
+          "fullName": "Lars Eller",
+          "number": 20,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479981,
+          "fullName": "Jonah Gadjovich",
+          "number": 12,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478147,
+          "fullName": "Bokondji Imama",
+          "number": 14,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477903,
+          "fullName": "Garnet Hathaway",
+          "number": 21,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481556,
+          "fullName": "John Beecher",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477493,
+          "fullName": "Aleksander Barkov",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477935,
+          "fullName": "Sam Bennett",
+          "number": 9,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483433,
+          "fullName": "Jack Devine",
+          "number": 38,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481065,
+          "fullName": "Angus Crookshank",
+          "number": 28,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478043,
+          "fullName": "Sam Lafferty",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481655,
+          "fullName": "Cole Schwindt",
+          "number": 79,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484224,
+          "fullName": "Gracyn Sawchyn",
+          "number": 59,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483878,
+          "fullName": "Kai Schwindt",
+          "number": 97,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480801,
+          "fullName": "Brady Tkachuk",
+          "number": 8,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485071,
+          "fullName": "Hunter St. Martin",
+          "number": 85,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480185,
+          "fullName": "Eetu Luostarinen",
+          "number": 27,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482113,
+          "fullName": "Anton Lundell",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8473419,
+          "fullName": "Brad Marchand",
+          "number": 63,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477933,
+          "fullName": "Sam Reinhart",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481133,
+          "fullName": "Cole Reinhardt",
+          "number": 29,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Florida Panthers",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Western",
+      "city": "Los Angeles",
+      "abbreviation": "LAK",
+      "players": [
+        {
+          "nhlPlayerId": 8474563,
+          "fullName": "Drew Doughty",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482730,
+          "fullName": "Brandt Clarke",
+          "number": 92,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484163,
+          "fullName": "Jakub Dvorak",
+          "number": 51,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475208,
+          "fullName": "Brian Dumoulin",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479998,
+          "fullName": "Mikey Anderson",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484243,
+          "fullName": "Koehn Ziemmer",
+          "number": 89,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476879,
+          "fullName": "Cody Ceci",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483699,
+          "fullName": "Angus Booth",
+          "number": 81,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476441,
+          "fullName": "Joel Edmundson",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484857,
+          "fullName": "Carter George",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476341,
+          "fullName": "Anton Forsberg",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481707,
+          "fullName": "Erik Portillo",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475311,
+          "fullName": "Darcy Kuemper",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482922,
+          "fullName": "Kirill Kirsanov",
+          "number": 78,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478176,
+          "fullName": "Joe Hicketts",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484844,
+          "fullName": "Jared Woolley",
+          "number": 80,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483509,
+          "fullName": "Otto Salin",
+          "number": 60,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483756,
+          "fullName": "Jared Wright",
+          "number": 53,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480252,
+          "fullName": "Cole Guttman",
+          "number": 82,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477942,
+          "fullName": "Kevin Fiala",
+          "number": 22,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482466,
+          "fullName": "Aatu Jamsen",
+          "number": 74,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482726,
+          "fullName": "Samuel Helenius",
+          "number": 79,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482124,
+          "fullName": "Quinton Byfield",
+          "number": 55,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476469,
+          "fullName": "Joel Armia",
+          "number": 40,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483675,
+          "fullName": "Kenny Connors",
+          "number": 34,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482160,
+          "fullName": "Martin Chromiak",
+          "number": 42,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477960,
+          "fullName": "Adrian Kempe",
+          "number": 9,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482748,
+          "fullName": "Francesco Pinelli",
+          "number": 73,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478550,
+          "fullName": "Artemi Panarin",
+          "number": 10,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483406,
+          "fullName": "Taylor Ward",
+          "number": 52,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481532,
+          "fullName": "Alex Turcotte",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476872,
+          "fullName": "Scott Laughton",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482155,
+          "fullName": "Alex Laferriere",
+          "number": 14,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479675,
+          "fullName": "Trevor Moore",
+          "number": 12,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483052,
+          "fullName": "Kaleb Lawrence",
+          "number": 88,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Los Angeles Kings",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Western",
+      "city": "Minnesota",
+      "abbreviation": "MIN",
+      "players": [
+        {
+          "nhlPlayerId": 8482094,
+          "fullName": "Daemon Hunt",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480800,
+          "fullName": "Quinn Hughes",
+          "number": 43,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482781,
+          "fullName": "Carson Lambos",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482641,
+          "fullName": "Matt Kiersted",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476463,
+          "fullName": "Jonas Brodin",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474567,
+          "fullName": "Zach Bogosian",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8486166,
+          "fullName": "Viking Gustafsson Nyberg",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482122,
+          "fullName": "Brock Faber",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476874,
+          "fullName": "Olli Maatta",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475717,
+          "fullName": "Calvin Pickard",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483918,
+          "fullName": "Riley Mercer",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485037,
+          "fullName": "Chase Wutzke",
+          "number": 95,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482661,
+          "fullName": "Jesper Wallstedt",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483766,
+          "fullName": "David Spacek",
+          "number": 82,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482686,
+          "fullName": "Jack Peart",
+          "number": 49,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479406,
+          "fullName": "Filip Gustavsson",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8474716,
+          "fullName": "Jared Spurgeon",
+          "number": 46,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483525,
+          "fullName": "Danila Yurov",
+          "number": 22,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475220,
+          "fullName": "Marcus Foligno",
+          "number": 17,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478493,
+          "fullName": "Joel Eriksson Ek",
+          "number": 14,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483452,
+          "fullName": "Hunter Haight",
+          "number": 37,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8473422,
+          "fullName": "Nick Foligno",
+          "number": 71,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481557,
+          "fullName": "Matt Boldy",
+          "number": 12,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482863,
+          "fullName": "Caedan Bankier",
+          "number": 76,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476399,
+          "fullName": "Blake Coleman",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481553,
+          "fullName": "Bobby Brink",
+          "number": 10,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477451,
+          "fullName": "Ryan Hartman",
+          "number": 38,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479972,
+          "fullName": "Mason Shaw",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485702,
+          "fullName": "Maxim Shabanov",
+          "number": 49,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478508,
+          "fullName": "Yakov Trenin",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481477,
+          "fullName": "Nico Sturm",
+          "number": 78,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478864,
+          "fullName": "Kirill Kaprizov",
+          "number": 97,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484178,
+          "fullName": "Riley Heidt",
+          "number": 58,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475752,
+          "fullName": "Tyler Pitlick",
+          "number": 19,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477446,
+          "fullName": "Michael McCarron",
+          "number": 47,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Minnesota Wild",
+      "division": "Central"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Montreal",
+      "abbreviation": "MTL",
+      "players": [
+        {
+          "nhlPlayerId": 8483686,
+          "fullName": "Adam Engstrom",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480865,
+          "fullName": "Noah Dobson",
+          "number": 53,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483457,
+          "fullName": "Lane Hutson",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482087,
+          "fullName": "Kaiden Guhle",
+          "number": 21,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484533,
+          "fullName": "Tyler Thorpe",
+          "number": 24,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480074,
+          "fullName": "Alexandre Texier",
+          "number": 85,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478851,
+          "fullName": "Alexandre Carrier",
+          "number": 45,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484403,
+          "fullName": "Florian Xhekaj",
+          "number": 63,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482487,
+          "fullName": "Jakub Dobes",
+          "number": 75,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482964,
+          "fullName": "Arber Xhekaj",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478470,
+          "fullName": "Samuel Montembeault",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484170,
+          "fullName": "Jacob Fowler",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485008,
+          "fullName": "Owen Protz",
+          "number": 68,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476875,
+          "fullName": "Mike Matheson",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481593,
+          "fullName": "Jayden Struble",
+          "number": 47,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484220,
+          "fullName": "David Reinbacher",
+          "number": 64,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483549,
+          "fullName": "Lucas Condotta",
+          "number": 82,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481540,
+          "fullName": "Cole Caufield",
+          "number": 13,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476479,
+          "fullName": "Phillip Danault",
+          "number": 24,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481523,
+          "fullName": "Kirby Dach",
+          "number": 77,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483424,
+          "fullName": "Owen Beck",
+          "number": 62,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476981,
+          "fullName": "Josh Anderson",
+          "number": 17,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482737,
+          "fullName": "Zachary Bolduc",
+          "number": 76,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475968,
+          "fullName": "Alex Belzile",
+          "number": 60,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481618,
+          "fullName": "Alex Newhook",
+          "number": 15,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483488,
+          "fullName": "Filip Mesar",
+          "number": 46,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480018,
+          "fullName": "Nick Suzuki",
+          "number": 14,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483515,
+          "fullName": "Juraj SlafkovskÃ½",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484984,
+          "fullName": "Ivan Demidov",
+          "number": 93,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483728,
+          "fullName": "Jared Davidson",
+          "number": 49,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482775,
+          "fullName": "Oliver Kapanen",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478133,
+          "fullName": "Jake Evans",
+          "number": 71,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Montreal Canadiens",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Western",
+      "city": "Nashville",
+      "abbreviation": "NSH",
+      "players": [
+        {
+          "nhlPlayerId": 8479980,
+          "fullName": "Nicolas Hague",
+          "number": 41,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485000,
+          "fullName": "Viggo Gustafsson",
+          "number": 46,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484196,
+          "fullName": "Tanner Molendyk",
+          "number": 50,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474600,
+          "fullName": "Roman Josi",
+          "number": 59,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484241,
+          "fullName": "Matthew Wood",
+          "number": 71,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484412,
+          "fullName": "Joey Willis",
+          "number": 61,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484174,
+          "fullName": "Andrew Gibson",
+          "number": 92,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482111,
+          "fullName": "Justin Barron",
+          "number": 20,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483575,
+          "fullName": "Matt Murray",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481020,
+          "fullName": "Justus Annunen",
+          "number": 29,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477424,
+          "fullName": "Juuse Saros",
+          "number": 74,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485473,
+          "fullName": "Isak Posch",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476869,
+          "fullName": "Brady Skjei",
+          "number": 76,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480246,
+          "fullName": "Nick Perbix",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482482,
+          "fullName": "Adam Wilsby",
+          "number": 83,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482715,
+          "fullName": "Ryan Ufko",
+          "number": 85,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482103,
+          "fullName": "Ozzy Wiesblatt",
+          "number": 89,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483465,
+          "fullName": "Joakim Kemell",
+          "number": 25,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8485005,
+          "fullName": "Hiroki Gojsic",
+          "number": 53,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481422,
+          "fullName": "Jake Lucchini",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484187,
+          "fullName": "Kalan Lind",
+          "number": 48,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482146,
+          "fullName": "Luke Evangelista",
+          "number": 77,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484165,
+          "fullName": "David Edstrom",
+          "number": 60,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476887,
+          "fullName": "Filip Forsberg",
+          "number": 9,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484494,
+          "fullName": "Aiden Fink",
+          "number": 18,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483844,
+          "fullName": "Austin Roest",
+          "number": 93,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475158,
+          "fullName": "Ryan O\u0027Reilly",
+          "number": 90,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8474564,
+          "fullName": "Steven Stamkos",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483513,
+          "fullName": "Reid Schaefer",
+          "number": 49,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485405,
+          "fullName": "Brady Martin",
+          "number": 44,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476539,
+          "fullName": "Jonathan Marchessault",
+          "number": 81,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483696,
+          "fullName": "Cole O\u0027Hara",
+          "number": 19,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484206,
+          "fullName": "Felix Nilsson",
+          "number": 62,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Nashville Predators",
+      "division": "Central"
+    },
+    {
+      "conference": "Eastern",
+      "city": "New Jersey",
+      "abbreviation": "NJD",
+      "players": [
+        {
+          "nhlPlayerId": 8482194,
+          "fullName": "Ethan Edwards",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483085,
+          "fullName": "Mikael Diotte",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476462,
+          "fullName": "Dougie Hamilton",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482684,
+          "fullName": "Luke Hughes",
+          "number": 43,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483086,
+          "fullName": "Jeremy Hanzel",
+          "number": 56,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478400,
+          "fullName": "Colin White",
+          "number": 36,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479362,
+          "fullName": "Riley Tufte",
+          "number": 10,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483429,
+          "fullName": "Seamus Casey",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475455,
+          "fullName": "Brenden Dillon",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480990,
+          "fullName": "Declan Chisholm",
+          "number": 47,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481609,
+          "fullName": "Vladislav Kolyachonok",
+          "number": 18,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474596,
+          "fullName": "Jake Allen",
+          "number": 34,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482873,
+          "fullName": "Topias Vilen",
+          "number": 38,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482076,
+          "fullName": "Nico Daws",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479496,
+          "fullName": "David Rittich",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482867,
+          "fullName": "Jakub Malek",
+          "number": 85,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484198,
+          "fullName": "Etienne Morin",
+          "number": 59,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480192,
+          "fullName": "Johnathan Kovacevic",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477488,
+          "fullName": "Brett Pesce",
+          "number": 22,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484987,
+          "fullName": "Anton Silayev",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478399,
+          "fullName": "Jonas Siegenthaler",
+          "number": 71,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484834,
+          "fullName": "Ben Steeves",
+          "number": 37,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481721,
+          "fullName": "Arseny Gritsyuk",
+          "number": 81,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479996,
+          "fullName": "Cody Glass",
+          "number": 12,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484177,
+          "fullName": "Lenni Hameenaho",
+          "number": 29,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481559,
+          "fullName": "Jack Hughes",
+          "number": 86,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480002,
+          "fullName": "Nico Hischier",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480003,
+          "fullName": "Jesper Boqvist",
+          "number": 70,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475760,
+          "fullName": "Nick Bjugstad",
+          "number": 72,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479407,
+          "fullName": "Jesper Bratt",
+          "number": 63,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483439,
+          "fullName": "Josh Filmon",
+          "number": 89,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477015,
+          "fullName": "Connor Brown",
+          "number": 16,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482941,
+          "fullName": "Shane Lachance",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476474,
+          "fullName": "Stefan Noesen",
+          "number": 11,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482110,
+          "fullName": "Dawson Mercer",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483841,
+          "fullName": "Xavier Parent",
+          "number": 67,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484405,
+          "fullName": "Cam Squires",
+          "number": 77,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478542,
+          "fullName": "Evan Rodrigues",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477511,
+          "fullName": "Anthony Mantha",
+          "number": 39,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483695,
+          "fullName": "Amadeus Lombardi",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483397,
+          "fullName": "Marc McLaughlin",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484616,
+          "fullName": "Matyas Melovsky",
+          "number": 83,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478414,
+          "fullName": "Timo Meier",
+          "number": 28,
+          "positionCode": "R"
+        }
+      ],
+      "name": "New Jersey Devils",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Eastern",
+      "city": "New York",
+      "abbreviation": "NYI",
+      "players": [
+        {
+          "nhlPlayerId": 8483448,
+          "fullName": "Isaiah George",
+          "number": 36,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477950,
+          "fullName": "Tony DeAngelo",
+          "number": 77,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483498,
+          "fullName": "Calle Odelius",
+          "number": 39,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476429,
+          "fullName": "Scott Mayfield",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485462,
+          "fullName": "Gleb Veremyev",
+          "number": 67,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475170,
+          "fullName": "Brayden Schenn",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478451,
+          "fullName": "Ethan Bear",
+          "number": 74,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485352,
+          "fullName": "Kashawn Aitcheson",
+          "number": 37,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476917,
+          "fullName": "Adam Pelech",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478009,
+          "fullName": "Ilya Sorokin",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481569,
+          "fullName": "Marshall Warren",
+          "number": 41,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8473575,
+          "fullName": "Semyon Varlamov",
+          "number": 40,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482472,
+          "fullName": "Henrik Tikkanen",
+          "number": 70,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477506,
+          "fullName": "Ryan Pulock",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484766,
+          "fullName": "Jesse Pulkkinen",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485366,
+          "fullName": "Matthew Schaefer",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481014,
+          "fullName": "Alexander Romanov",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482476,
+          "fullName": "Emil Heineman",
+          "number": 51,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480853,
+          "fullName": "Liam Foudy",
+          "number": 43,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477500,
+          "fullName": "Bo Horvat",
+          "number": 14,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481601,
+          "fullName": "Simon Holmstrom",
+          "number": 92,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475231,
+          "fullName": "Casey Cizikas",
+          "number": 53,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478445,
+          "fullName": "Mathew Barzal",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485388,
+          "fullName": "Victor Eklund",
+          "number": 73,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477407,
+          "fullName": "Anthony Duclair",
+          "number": 11,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482154,
+          "fullName": "Alex Jefferies",
+          "number": 45,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476292,
+          "fullName": "Ondrej Palat",
+          "number": 81,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476419,
+          "fullName": "Jean-Gabriel Pageau",
+          "number": 44,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484221,
+          "fullName": "Calum Ritchie",
+          "number": 64,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475151,
+          "fullName": "Kyle Palmieri",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485490,
+          "fullName": "Joey Larson",
+          "number": 61,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483104,
+          "fullName": "Daylan Kuefler",
+          "number": 52,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484208,
+          "fullName": "Jesse Nurmi",
+          "number": 72,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481237,
+          "fullName": "Kyle MacLean",
+          "number": 32,
+          "positionCode": "C"
+        }
+      ],
+      "name": "New York Islanders",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Eastern",
+      "city": "New York",
+      "abbreviation": "NYR",
+      "players": [
+        {
+          "nhlPlayerId": 8479323,
+          "fullName": "Adam Fox",
+          "number": 23,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478882,
+          "fullName": "Vladislav Gavrikov",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482861,
+          "fullName": "Vincent Iorio",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476459,
+          "fullName": "Mika Zibanejad",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480434,
+          "fullName": "Sean Durzi",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484169,
+          "fullName": "Drew Fortescue",
+          "number": 45,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477969,
+          "fullName": "Marcus Pettersson",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482193,
+          "fullName": "Dylan Garand",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476914,
+          "fullName": "Joonas Korpisalo",
+          "number": 70,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8478048,
+          "fullName": "Igor Shesterkin",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481525,
+          "fullName": "Matthew Robertson",
+          "number": 29,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482073,
+          "fullName": "Braden Schneider",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480001,
+          "fullName": "Urho Vaakanainen",
+          "number": 18,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481604,
+          "fullName": "Pavel Dorofeyev",
+          "number": 16,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481789,
+          "fullName": "Tye Kartye",
+          "number": 24,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483690,
+          "fullName": "Noah Laba",
+          "number": 42,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477416,
+          "fullName": "Oliver Bjorkstrand",
+          "number": 28,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482877,
+          "fullName": "Jaroslav Chmelar",
+          "number": 49,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482157,
+          "fullName": "Will Cuylle",
+          "number": 50,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482109,
+          "fullName": "Alexis LafreniÃ¨re",
+          "number": 13,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482460,
+          "fullName": "Matt Rempe",
+          "number": 73,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483669,
+          "fullName": "Adam Sykora",
+          "number": 38,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480813,
+          "fullName": "Joe Veleno",
+          "number": 90,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476468,
+          "fullName": "J.T. Miller",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484210,
+          "fullName": "Gabe Perreault",
+          "number": 94,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479390,
+          "fullName": "Taylor Raddysh",
+          "number": 14,
+          "positionCode": "R"
+        }
+      ],
+      "name": "New York Rangers",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Ottawa",
+      "abbreviation": "OTT",
+      "players": [
+        {
+          "nhlPlayerId": 8480075,
+          "fullName": "Cameron Crotty",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482095,
+          "fullName": "Tyler Kleven",
+          "number": 43,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484321,
+          "fullName": "Nikolas Matinpalo",
+          "number": 33,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482116,
+          "fullName": "Tim StÃ¼tzle",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480188,
+          "fullName": "Fabian Zetterlund",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478469,
+          "fullName": "Thomas Chabot",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482105,
+          "fullName": "Jake Sanderson",
+          "number": 85,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481035,
+          "fullName": "Samuel Ersson",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482447,
+          "fullName": "Leevi MerilÃ¤inen",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476999,
+          "fullName": "Linus Ullmark",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481606,
+          "fullName": "Jordan Spence",
+          "number": 10,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484759,
+          "fullName": "Carter Yakemchuk",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482245,
+          "fullName": "Artem Zub",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476393,
+          "fullName": "Nick Cousins",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481528,
+          "fullName": "Dylan Cozens",
+          "number": 24,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482667,
+          "fullName": "William Eklund",
+          "number": 27,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478020,
+          "fullName": "Michael Amadio",
+          "number": 22,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480208,
+          "fullName": "Drake Batherson",
+          "number": 19,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477444,
+          "fullName": "Andre Burakovsky",
+          "number": 95,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477998,
+          "fullName": "Warren Foegele",
+          "number": 37,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478173,
+          "fullName": "Hayden Hodgson",
+          "number": 42,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477073,
+          "fullName": "Kurtis MacDermid",
+          "number": 23,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481596,
+          "fullName": "Shane Pinto",
+          "number": 12,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8473512,
+          "fullName": "Claude Giroux",
+          "number": 28,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482092,
+          "fullName": "Ridly Greig",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483676,
+          "fullName": "Stephen Halliday",
+          "number": 34,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Ottawa Senators",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Philadelphia",
+      "abbreviation": "PHI",
+      "players": [
+        {
+          "nhlPlayerId": 8482169,
+          "fullName": "Helge Grans",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484804,
+          "fullName": "Spencer Gill",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483760,
+          "fullName": "Hunter McDonald",
+          "number": 75,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483460,
+          "fullName": "David Jiricek",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481533,
+          "fullName": "Trevor Zegras",
+          "number": 46,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480015,
+          "fullName": "Owen Tippett",
+          "number": 74,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482142,
+          "fullName": "Jamie Drysdale",
+          "number": 9,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484148,
+          "fullName": "Oliver Bonk",
+          "number": 59,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484147,
+          "fullName": "Carson Bjarnason",
+          "number": 64,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481546,
+          "fullName": "Cam York",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478435,
+          "fullName": "Dan Vladar",
+          "number": 80,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482783,
+          "fullName": "Aleksei Kolosov",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477499,
+          "fullName": "Rasmus Ristolainen",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482804,
+          "fullName": "Ty Murchison",
+          "number": 96,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476372,
+          "fullName": "Nick Seeler",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477948,
+          "fullName": "Travis Sanheim",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477989,
+          "fullName": "Christian Dvorak",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476461,
+          "fullName": "Sean Couturier",
+          "number": 14,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481848,
+          "fullName": "Jacob Gaucher",
+          "number": 78,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482159,
+          "fullName": "Tyson Foerster",
+          "number": 71,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483731,
+          "fullName": "Alex Bump",
+          "number": 20,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484142,
+          "fullName": "Denver Barkey",
+          "number": 52,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484156,
+          "fullName": "Alex Ciernik",
+          "number": 45,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480220,
+          "fullName": "Noah Cates",
+          "number": 27,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484779,
+          "fullName": "Jett Luchanko",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478439,
+          "fullName": "Travis Konecny",
+          "number": 11,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484387,
+          "fullName": "Matvei Michkov",
+          "number": 39,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8485406,
+          "fullName": "Porter Martone",
+          "number": 94,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479336,
+          "fullName": "Carl Grundstrom",
+          "number": 91,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483733,
+          "fullName": "Nikita Grebenkin",
+          "number": 29,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483787,
+          "fullName": "Cole Knuble",
+          "number": 54,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483461,
+          "fullName": "Devin Kaplan",
+          "number": 68,
+          "positionCode": "R"
+        }
+      ],
+      "name": "Philadelphia Flyers",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Pittsburgh",
+      "abbreviation": "PIT",
+      "players": [
+        {
+          "nhlPlayerId": 8483398,
+          "fullName": "Declan Carlile",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479398,
+          "fullName": "Samuel Girard",
+          "number": 49,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481725,
+          "fullName": "Elmer Soderblom",
+          "number": 25,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481582,
+          "fullName": "Nick Robertson",
+          "number": 14,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8475810,
+          "fullName": "Bryan Rust",
+          "number": 17,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8474578,
+          "fullName": "Erik Karlsson",
+          "number": 65,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483703,
+          "fullName": "Sergei Murashov",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481668,
+          "fullName": "Arturs Silovs",
+          "number": 37,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477845,
+          "fullName": "Trevor van Riemsdyk",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481527,
+          "fullName": "Kaedan Korczak",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8471724,
+          "fullName": "Kris Letang",
+          "number": 58,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476483,
+          "fullName": "Rickard Rakell",
+          "number": 67,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480980,
+          "fullName": "Connor Dewar",
+          "number": 19,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485414,
+          "fullName": "Ben Kindel",
+          "number": 81,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8471675,
+          "fullName": "Sidney Crosby",
+          "number": 87,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479638,
+          "fullName": "Justin Brazeau",
+          "number": 16,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482475,
+          "fullName": "Egor Chinakhov",
+          "number": 59,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482758,
+          "fullName": "Ville Koivunen",
+          "number": 41,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8471215,
+          "fullName": "Evgeni Malkin",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478438,
+          "fullName": "Tommy Novak",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481481,
+          "fullName": "Blake Lizotte",
+          "number": 46,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483808,
+          "fullName": "Andrei Kuzmenko",
+          "number": 10,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482148,
+          "fullName": "Hendrix Lapierre",
+          "number": 22,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Pittsburgh Penguins",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Western",
+      "city": "San Jose",
+      "abbreviation": "SJS",
+      "players": [
+        {
+          "nhlPlayerId": 8484806,
+          "fullName": "Sam Dickinson",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484152,
+          "fullName": "Luca Cagnoni",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483666,
+          "fullName": "Mattias Havelid",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479333,
+          "fullName": "Libor Hajek",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482700,
+          "fullName": "Nolan Allan",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475726,
+          "fullName": "Tyler Toffoli",
+          "number": 73,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8486103,
+          "fullName": "Ivar Stenberg",
+          "number": 41,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484845,
+          "fullName": "Carson Wetsch",
+          "number": 62,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477505,
+          "fullName": "Alexander Wennberg",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480891,
+          "fullName": "Michael Kesselring",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482137,
+          "fullName": "Yaroslav Askarov",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476885,
+          "fullName": "Jacob Trouba",
+          "number": 65,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477968,
+          "fullName": "Alex Nedeljkovic",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477480,
+          "fullName": "Eric Comrie",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8486205,
+          "fullName": "Phillip Sinn",
+          "number": 53,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475200,
+          "fullName": "Dmitry Orlov",
+          "number": 9,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477498,
+          "fullName": "Darnell Nurse",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484763,
+          "fullName": "Leo Sahlin Wallenius",
+          "number": 72,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484421,
+          "fullName": "Eric Pohlkamp",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482776,
+          "fullName": "Andre Gasseau",
+          "number": 26,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480848,
+          "fullName": "Ty Dellandrea",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480825,
+          "fullName": "Patrick Giles",
+          "number": 54,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478874,
+          "fullName": "Adam Gaudette",
+          "number": 81,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484994,
+          "fullName": "Igor Chernyshov",
+          "number": 92,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483428,
+          "fullName": "Filip Bystedt",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479718,
+          "fullName": "Alex BarrÃ©-Boulet",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484801,
+          "fullName": "Macklin Celebrini",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482206,
+          "fullName": "Ethan Cardwell",
+          "number": 56,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476624,
+          "fullName": "Barclay Goodrow",
+          "number": 23,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482859,
+          "fullName": "Zack Ostapchuk",
+          "number": 63,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484200,
+          "fullName": "Quentin Musty",
+          "number": 13,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484227,
+          "fullName": "Will Smith",
+          "number": 2,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480748,
+          "fullName": "Kiefer Sherwood",
+          "number": 44,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485402,
+          "fullName": "Michael Misa",
+          "number": 77,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481517,
+          "fullName": "Brett Leason",
+          "number": 17,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484911,
+          "fullName": "Collin Graf",
+          "number": 51,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478975,
+          "fullName": "Mason Marchment",
+          "number": 27,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483481,
+          "fullName": "Cam Lund",
+          "number": 46,
+          "positionCode": "C"
+        }
+      ],
+      "name": "San Jose Sharks",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Western",
+      "city": "Seattle",
+      "abbreviation": "SEA",
+      "players": [
+        {
+          "nhlPlayerId": 8478407,
+          "fullName": "Vince Dunn",
+          "number": 29,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482858,
+          "fullName": "Ryker Evans",
+          "number": 41,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479985,
+          "fullName": "Cale Fleury",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482751,
+          "fullName": "Ryan Winterton",
+          "number": 26,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483524,
+          "fullName": "Shane Wright",
+          "number": 51,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484838,
+          "fullName": "Alexis Bernier",
+          "number": 43,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476457,
+          "fullName": "Adam Larsson",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478916,
+          "fullName": "Joey Daccord",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475831,
+          "fullName": "Philipp Grubauer",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485003,
+          "fullName": "Kim Saarinen",
+          "number": 45,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479324,
+          "fullName": "Ryan Lindgren",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479372,
+          "fullName": "Joshua Mahura",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477986,
+          "fullName": "Brandon Montour",
+          "number": 62,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474586,
+          "fullName": "Jordan Eberle",
+          "number": 7,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8486009,
+          "fullName": "Ryden Evers",
+          "number": 91,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477919,
+          "fullName": "Frederick Gaudreau",
+          "number": 89,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482665,
+          "fullName": "Matty Beniers",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484800,
+          "fullName": "Berkly Catton",
+          "number": 27,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480876,
+          "fullName": "Curtis Douglas",
+          "number": 42,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481554,
+          "fullName": "Kaapo Kakko",
+          "number": 84,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484773,
+          "fullName": "Julius Miettinen",
+          "number": 49,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482713,
+          "fullName": "Mackie Samoskevich",
+          "number": 11,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476905,
+          "fullName": "Chandler Stephenson",
+          "number": 9,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477955,
+          "fullName": "Jared McCann",
+          "number": 19,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482259,
+          "fullName": "Bobby McMann",
+          "number": 74,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483570,
+          "fullName": "Ben Meyers",
+          "number": 59,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Seattle Kraken",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Western",
+      "city": "St. Louis",
+      "abbreviation": "STL",
+      "players": [
+        {
+          "nhlPlayerId": 8481598,
+          "fullName": "Philip Broberg",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478443,
+          "fullName": "Brandon Carlo",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477573,
+          "fullName": "Nathan Walker",
+          "number": 26,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480023,
+          "fullName": "Robert Thomas",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480281,
+          "fullName": "Alexey Toropchenko",
+          "number": 13,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475764,
+          "fullName": "Cam Fowler",
+          "number": 17,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476412,
+          "fullName": "Jordan Binnington",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480981,
+          "fullName": "Joel Hofer",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8481006,
+          "fullName": "Tyler Tucker",
+          "number": 75,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482733,
+          "fullName": "Logan Mailloux",
+          "number": 23,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476892,
+          "fullName": "Colton Parayko",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480459,
+          "fullName": "Pius Suter",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482090,
+          "fullName": "Jack Finley",
+          "number": 37,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482077,
+          "fullName": "Dylan Holloway",
+          "number": 81,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484164,
+          "fullName": "Dalibor Dvorsky",
+          "number": 15,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481013,
+          "fullName": "Jonatan Berggren",
+          "number": 29,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477402,
+          "fullName": "Pavel Buchnevich",
+          "number": 89,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8477527,
+          "fullName": "Ross Johnston",
+          "number": 49,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483516,
+          "fullName": "Jimmy Snuggerud",
+          "number": 21,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476897,
+          "fullName": "Oskar Sundqvist",
+          "number": 70,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482089,
+          "fullName": "Jake Neighbours",
+          "number": 63,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481580,
+          "fullName": "Connor McMichael",
+          "number": 77,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482745,
+          "fullName": "Mason McTavish",
+          "number": 83,
+          "positionCode": "C"
+        }
+      ],
+      "name": "St. Louis Blues",
+      "division": "Central"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Tampa Bay",
+      "abbreviation": "TBL",
+      "players": [
+        {
+          "nhlPlayerId": 8481719,
+          "fullName": "Max Crozier",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478416,
+          "fullName": "Erik Cernak",
+          "number": 81,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480426,
+          "fullName": "Charle-Edouard D\u0027Astous",
+          "number": 51,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482168,
+          "fullName": "Maxim Groshev",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483692,
+          "fullName": "Dyllan Gill",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474590,
+          "fullName": "John Carlson",
+          "number": 74,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477149,
+          "fullName": "Scott Sabourin",
+          "number": 46,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483921,
+          "fullName": "Milo Roelens",
+          "number": 36,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485091,
+          "fullName": "Noah Steen",
+          "number": 67,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479705,
+          "fullName": "Jeffrey Viel",
+          "number": 25,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484507,
+          "fullName": "Gabriel Szturc",
+          "number": 96,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475167,
+          "fullName": "Victor Hedman",
+          "number": 77,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477992,
+          "fullName": "Jonas Johansson",
+          "number": 31,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483710,
+          "fullName": "Dennis Hildeby",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484636,
+          "fullName": "Harrison Meneghin",
+          "number": 1,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476883,
+          "fullName": "Andrei Vasilevskiy",
+          "number": 88,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480885,
+          "fullName": "Olivier Rodrigue",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477463,
+          "fullName": "Steven Santini",
+          "number": 16,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482929,
+          "fullName": "Emil Lilleberg",
+          "number": 78,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8486241,
+          "fullName": "Tomas Kralovic",
+          "number": 82,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481547,
+          "fullName": "Simon Lundmark",
+          "number": 7,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482655,
+          "fullName": "J.J. Moser",
+          "number": 90,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474151,
+          "fullName": "Ryan McDonagh",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483447,
+          "fullName": "Conor Geekie",
+          "number": 14,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484173,
+          "fullName": "Ethan Gauthier",
+          "number": 89,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476878,
+          "fullName": "Zemgus Girgensons",
+          "number": 28,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476826,
+          "fullName": "Yanni Gourde",
+          "number": 37,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482201,
+          "fullName": "Gage Goncalves",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482951,
+          "fullName": "Cooper Flinton",
+          "number": 50,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484310,
+          "fullName": "Tristan Allard",
+          "number": 13,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481720,
+          "fullName": "Nick Abruzzese",
+          "number": 80,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478519,
+          "fullName": "Anthony Cirelli",
+          "number": 71,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482663,
+          "fullName": "Dylan Duke",
+          "number": 53,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485386,
+          "fullName": "Ethan Czata",
+          "number": 45,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477404,
+          "fullName": "Jake Guentzel",
+          "number": 59,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481624,
+          "fullName": "Ilya Mikheyev",
+          "number": 95,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482518,
+          "fullName": "Lucas Mercuri",
+          "number": 75,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484770,
+          "fullName": "Sam O\u0027Reilly",
+          "number": 23,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478010,
+          "fullName": "Brayden Point",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481592,
+          "fullName": "Jakob Pelletier",
+          "number": 11,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483727,
+          "fullName": "Connor Kurth",
+          "number": 68,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478424,
+          "fullName": "Jansen Harkins",
+          "number": 10,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479542,
+          "fullName": "Brandon Hagel",
+          "number": 38,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480995,
+          "fullName": "Pontus Holmberg",
+          "number": 29,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476453,
+          "fullName": "Nikita Kucherov",
+          "number": 86,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483752,
+          "fullName": "Dominic James",
+          "number": 17,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Tampa Bay Lightning",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Toronto",
+      "abbreviation": "TOR",
+      "players": [
+        {
+          "nhlPlayerId": 8477541,
+          "fullName": "Dakota Mermis",
+          "number": 36,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479026,
+          "fullName": "Philippe Myers",
+          "number": 51,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476853,
+          "fullName": "Morgan Rielly",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476931,
+          "fullName": "Jake McCabe",
+          "number": 22,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484464,
+          "fullName": "Noah Chadwick",
+          "number": 58,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484805,
+          "fullName": "Ben Danford",
+          "number": 38,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475171,
+          "fullName": "Oliver Ekman-Larsson",
+          "number": 95,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481570,
+          "fullName": "Cade Webber",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482515,
+          "fullName": "Artur Akhtyamov",
+          "number": 70,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8476932,
+          "fullName": "Anthony Stolarz",
+          "number": 41,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482174,
+          "fullName": "William Villeneuve",
+          "number": 76,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483546,
+          "fullName": "Marshall Rifai",
+          "number": 83,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479442,
+          "fullName": "Troy Stecher",
+          "number": 28,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475690,
+          "fullName": "Chris Tanev",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485049,
+          "fullName": "Miroslav Holinka",
+          "number": 98,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478057,
+          "fullName": "Dakota Joshua",
+          "number": 81,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482720,
+          "fullName": "Matthew Knies",
+          "number": 23,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485467,
+          "fullName": "Luke Haymes",
+          "number": 43,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484158,
+          "fullName": "Easton Cowan",
+          "number": 53,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477503,
+          "fullName": "Max Domi",
+          "number": 11,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480870,
+          "fullName": "Bo Groulx",
+          "number": 29,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484901,
+          "fullName": "Jacob Quillan",
+          "number": 26,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475166,
+          "fullName": "John Tavares",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482525,
+          "fullName": "Ryan Tverberg",
+          "number": 77,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479543,
+          "fullName": "Michael Pezzetta",
+          "number": 61,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8478904,
+          "fullName": "Steven Lorentz",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479318,
+          "fullName": "Auston Matthews",
+          "number": 34,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477939,
+          "fullName": "William Nylander",
+          "number": 88,
+          "positionCode": "R"
+        }
+      ],
+      "name": "Toronto Maple Leafs",
+      "division": "Atlantic"
+    },
+    {
+      "conference": "Western",
+      "city": "Utah",
+      "abbreviation": "UTA",
+      "players": [
+        {
+          "nhlPlayerId": 8480084,
+          "fullName": "Nick DeSimone",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483472,
+          "fullName": "Maveric Lamoureux",
+          "number": 10,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479977,
+          "fullName": "Kailer Yamamoto",
+          "number": 56,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479293,
+          "fullName": "Brandon Tanev",
+          "number": 13,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8476389,
+          "fullName": "Vincent Trocheck",
+          "number": 16,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478507,
+          "fullName": "John Marino",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477346,
+          "fullName": "MacKenzie Weegar",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478872,
+          "fullName": "Karel Vejmelka",
+          "number": 70,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484386,
+          "fullName": "Dmitri Simashev",
+          "number": 26,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477220,
+          "fullName": "Nate Schmidt",
+          "number": 88,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479410,
+          "fullName": "Mikhail Sergachev",
+          "number": 98,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478831,
+          "fullName": "Kevin Stenlund",
+          "number": 82,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478474,
+          "fullName": "Lawson Crouse",
+          "number": 67,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482699,
+          "fullName": "Dylan Guenther",
+          "number": 11,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483431,
+          "fullName": "Logan Cooley",
+          "number": 92,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484388,
+          "fullName": "Daniil But",
+          "number": 19,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8479619,
+          "fullName": "Michael Carcone",
+          "number": 53,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480849,
+          "fullName": "Barrett Hayton",
+          "number": 27,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477070,
+          "fullName": "Liam O\u0027Brien",
+          "number": 38,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8477951,
+          "fullName": "Nick Schmaltz",
+          "number": 8,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480855,
+          "fullName": "Jack McBain",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479343,
+          "fullName": "Clayton Keller",
+          "number": 9,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475314,
+          "fullName": "Anders Lee",
+          "number": 72,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Utah Mammoth",
+      "division": "Central"
+    },
+    {
+      "conference": "Western",
+      "city": "Vancouver",
+      "abbreviation": "VAN",
+      "players": [
+        {
+          "nhlPlayerId": 8483467,
+          "fullName": "Kirill Kudryavtsev",
+          "number": 59,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479425,
+          "fullName": "Filip Hronek",
+          "number": 17,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484202,
+          "fullName": "Sawyer Mynio",
+          "number": 45,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483768,
+          "fullName": "Victor Mancini",
+          "number": 90,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478465,
+          "fullName": "Guillaume Brisebois",
+          "number": 55,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484136,
+          "fullName": "Max Sasson",
+          "number": 63,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482839,
+          "fullName": "Cole Clayton",
+          "number": 34,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484798,
+          "fullName": "Zeev Buium",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480947,
+          "fullName": "Kevin Lankinen",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8477967,
+          "fullName": "Thatcher Demko",
+          "number": 35,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483751,
+          "fullName": "Ty Young",
+          "number": 85,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8484268,
+          "fullName": "Nikita Tolopilo",
+          "number": 60,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483678,
+          "fullName": "Elias Pettersson",
+          "number": 25,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476467,
+          "fullName": "Jamie Oleksiak",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484240,
+          "fullName": "Tom Willander",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8474568,
+          "fullName": "Luke Schenn",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482079,
+          "fullName": "Marco Rossi",
+          "number": 23,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481032,
+          "fullName": "Paul Cotter",
+          "number": 47,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8485385,
+          "fullName": "Braeden Cootes",
+          "number": 80,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475848,
+          "fullName": "Brendan Gallagher",
+          "number": 7,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478498,
+          "fullName": "Jake DeBrusk",
+          "number": 74,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483395,
+          "fullName": "Arshdeep Bains",
+          "number": 13,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484408,
+          "fullName": "Vilmer Alriksson",
+          "number": 46,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480078,
+          "fullName": "Filip Chytil",
+          "number": 77,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478444,
+          "fullName": "Brock Boeser",
+          "number": 6,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483499,
+          "fullName": "Liam Ohgren",
+          "number": 92,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482055,
+          "fullName": "Drew O\u0027Connor",
+          "number": 18,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482691,
+          "fullName": "Aatu RÃ¤ty",
+          "number": 54,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8480012,
+          "fullName": "Elias Pettersson",
+          "number": 40,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483476,
+          "fullName": "Jonathan LekkerimÃ¤ki",
+          "number": 88,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8481024,
+          "fullName": "Linus Karlsson",
+          "number": 94,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484406,
+          "fullName": "Ty Mueller",
+          "number": 39,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476907,
+          "fullName": "Mackenzie MacEachern",
+          "number": 20,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Vancouver Canucks",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Western",
+      "city": "Vegas",
+      "abbreviation": "VGK",
+      "players": [
+        {
+          "nhlPlayerId": 8479602,
+          "fullName": "Jeremy Davies",
+          "number": 84,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482141,
+          "fullName": "Lukas Cormier",
+          "number": 51,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480874,
+          "fullName": "Adam Ginning",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481572,
+          "fullName": "Ville Heinola",
+          "number": 14,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478396,
+          "fullName": "Noah Hanifin",
+          "number": 15,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479639,
+          "fullName": "Dylan Coghlan",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485251,
+          "fullName": "Kai Uchacz",
+          "number": 77,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485057,
+          "fullName": "Trent Swick",
+          "number": 76,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484466,
+          "fullName": "Tuomas Uronen",
+          "number": 37,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478397,
+          "fullName": "Rasmus Andersson",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8485661,
+          "fullName": "Alexander Weiermair",
+          "number": 18,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485138,
+          "fullName": "Viliam Kmec",
+          "number": 79,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478499,
+          "fullName": "Adin Hill",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479394,
+          "fullName": "Carter Hart",
+          "number": 79,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8482761,
+          "fullName": "Carl Lindbom",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483523,
+          "fullName": "Cameron Whitehead",
+          "number": 39,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8485002,
+          "fullName": "Pavel Moysevich",
+          "number": 83,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8478450,
+          "fullName": "Parker Wotherspoon",
+          "number": 29,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8475188,
+          "fullName": "Brayden McNabb",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478468,
+          "fullName": "Jeremy Lauzon",
+          "number": 5,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477034,
+          "fullName": "Jaycob Megna",
+          "number": 88,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481587,
+          "fullName": "Antti Tuomisto",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477447,
+          "fullName": "Shea Theodore",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483829,
+          "fullName": "Joe Fleming",
+          "number": 50,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478403,
+          "fullName": "Jack Eichel",
+          "number": 9,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483553,
+          "fullName": "Marc Gatcomb",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482512,
+          "fullName": "Jackson Hallum",
+          "number": 59,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483451,
+          "fullName": "Jordan Gustafson",
+          "number": 38,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475343,
+          "fullName": "Nic Dowd",
+          "number": 26,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483890,
+          "fullName": "Braeden Bowman",
+          "number": 42,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8477964,
+          "fullName": "Ivan Barbashev",
+          "number": 49,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484155,
+          "fullName": "Mathieu Cataford",
+          "number": 8,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482933,
+          "fullName": "Jakub Demek",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484803,
+          "fullName": "Trevor Connelly",
+          "number": 24,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8483748,
+          "fullName": "Ben Hemmerling",
+          "number": 63,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478109,
+          "fullName": "Victor Olofsson",
+          "number": 95,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478483,
+          "fullName": "Mitch Marner",
+          "number": 93,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480007,
+          "fullName": "Jonas Rondbjerg",
+          "number": 46,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8475913,
+          "fullName": "Mark Stone",
+          "number": 61,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8483511,
+          "fullName": "Matyas Sapovaliv",
+          "number": 25,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481534,
+          "fullName": "Raphael Lavoie",
+          "number": 36,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482125,
+          "fullName": "Alexander Holtz",
+          "number": 10,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476881,
+          "fullName": "Tomas Hertl",
+          "number": 48,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479353,
+          "fullName": "Brett Howden",
+          "number": 21,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479550,
+          "fullName": "Tanner Laczynski",
+          "number": 28,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476448,
+          "fullName": "William Karlsson",
+          "number": 71,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Vegas Golden Knights",
+      "division": "Pacific"
+    },
+    {
+      "conference": "Eastern",
+      "city": "Washington",
+      "abbreviation": "WSH",
+      "players": [
+        {
+          "nhlPlayerId": 8480796,
+          "fullName": "Martin FehÃ©rvÃ¡ry",
+          "number": 42,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484873,
+          "fullName": "Cole Hutson",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480043,
+          "fullName": "Timothy Liljegren",
+          "number": 27,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476880,
+          "fullName": "Tom Wilson",
+          "number": 43,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479345,
+          "fullName": "Jakob Chychrun",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479576,
+          "fullName": "Vincent Desharnais",
+          "number": 73,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479292,
+          "fullName": "Charlie Lindgren",
+          "number": 79,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483532,
+          "fullName": "Clay Stevenson",
+          "number": 33,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8480313,
+          "fullName": "Logan Thompson",
+          "number": 48,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8475795,
+          "fullName": "Dylan McIlrath",
+          "number": 52,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8478911,
+          "fullName": "Matt Roy",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480873,
+          "fullName": "Rasmus Sandin",
+          "number": 38,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477949,
+          "fullName": "Alex Tuch",
+          "number": 89,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8476432,
+          "fullName": "Boone Jenner",
+          "number": 22,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8479385,
+          "fullName": "Jordan Kyrou",
+          "number": 25,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484186,
+          "fullName": "Ryan Leonard",
+          "number": 9,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8478463,
+          "fullName": "Anthony Beauvillier",
+          "number": 72,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479400,
+          "fullName": "Pierre-Luc Dubois",
+          "number": 80,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483573,
+          "fullName": "Ethen Frank",
+          "number": 53,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8484999,
+          "fullName": "Ilya Protas",
+          "number": 62,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482088,
+          "fullName": "Justin Sourdif",
+          "number": 34,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478440,
+          "fullName": "Dylan Strome",
+          "number": 17,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483491,
+          "fullName": "Ivan Miroshnichenko",
+          "number": 63,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8471214,
+          "fullName": "Alex Ovechkin",
+          "number": 8,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8481656,
+          "fullName": "Aliaksei Protas",
+          "number": 21,
+          "positionCode": "L"
+        }
+      ],
+      "name": "Washington Capitals",
+      "division": "Metropolitan"
+    },
+    {
+      "conference": "Western",
+      "city": "Winnipeg",
+      "abbreviation": "WPG",
+      "players": [
+        {
+          "nhlPlayerId": 8477938,
+          "fullName": "Haydn Fleury",
+          "number": 24,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8479983,
+          "fullName": "Mario Ferraro",
+          "number": 38,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484854,
+          "fullName": "Alfons Freij",
+          "number": 48,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482192,
+          "fullName": "Isaak Phillips",
+          "number": 3,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8477504,
+          "fullName": "Josh Morrissey",
+          "number": 44,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8484242,
+          "fullName": "Brayden Yager",
+          "number": 29,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8485070,
+          "fullName": "Kieron Walton",
+          "number": 76,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483526,
+          "fullName": "Danil Zhilkin",
+          "number": 53,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476331,
+          "fullName": "Dylan DeMelo",
+          "number": 2,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8482459,
+          "fullName": "Tyrel Bauer",
+          "number": 77,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8476945,
+          "fullName": "Connor Hellebuyck",
+          "number": 37,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483711,
+          "fullName": "Domenic DiVincentiis",
+          "number": 50,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483114,
+          "fullName": "Thomas Milic",
+          "number": 32,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8479973,
+          "fullName": "Stuart Skinner",
+          "number": 74,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483659,
+          "fullName": "Isaac Poulter",
+          "number": 30,
+          "positionCode": "G"
+        },
+        {
+          "nhlPlayerId": 8483510,
+          "fullName": "Elias Salomonsson",
+          "number": 57,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480145,
+          "fullName": "Neal Pionk",
+          "number": 4,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8480049,
+          "fullName": "Dylan Samberg",
+          "number": 54,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481567,
+          "fullName": "Henry Thrun",
+          "number": 8,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8481030,
+          "fullName": "Jack St. Ivany",
+          "number": 6,
+          "positionCode": "D"
+        },
+        {
+          "nhlPlayerId": 8483520,
+          "fullName": "Fabian Wagner",
+          "number": 58,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484135,
+          "fullName": "Parker Ford",
+          "number": 25,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8482652,
+          "fullName": "Walker Duehr",
+          "number": 71,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8479393,
+          "fullName": "Noah Gregor",
+          "number": 73,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480113,
+          "fullName": "Alex Iafallo",
+          "number": 9,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484864,
+          "fullName": "Kevin He",
+          "number": 46,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8480289,
+          "fullName": "Morgan Barron",
+          "number": 36,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8484143,
+          "fullName": "Colby Barlow",
+          "number": 49,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8486025,
+          "fullName": "Viggo BjÃ¶rck",
+          "number": 61,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8478398,
+          "fullName": "Kyle Connor",
+          "number": 81,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8482787,
+          "fullName": "Nikita Chibrikov",
+          "number": 90,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482149,
+          "fullName": "Cole Perfetti",
+          "number": 91,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8475799,
+          "fullName": "Nino Niederreiter",
+          "number": 62,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8482765,
+          "fullName": "Isak Rosen",
+          "number": 27,
+          "positionCode": "R"
+        },
+        {
+          "nhlPlayerId": 8480014,
+          "fullName": "Gabriel Vilardi",
+          "number": 13,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476460,
+          "fullName": "Mark Scheifele",
+          "number": 55,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8481043,
+          "fullName": "Cole Koepke",
+          "number": 45,
+          "positionCode": "L"
+        },
+        {
+          "nhlPlayerId": 8484430,
+          "fullName": "Jacob Julien",
+          "number": 67,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8483471,
+          "fullName": "Brad Lambert",
+          "number": 93,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476480,
+          "fullName": "Vladislav Namestnikov",
+          "number": 7,
+          "positionCode": "C"
+        },
+        {
+          "nhlPlayerId": 8476392,
+          "fullName": "Adam Lowry",
+          "number": 17,
+          "positionCode": "C"
+        }
+      ],
+      "name": "Winnipeg Jets",
+      "division": "Central"
+    }
+  ]
+}

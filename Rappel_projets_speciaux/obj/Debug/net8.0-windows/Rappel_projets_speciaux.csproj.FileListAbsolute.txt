@@ -19,3 +19,29 @@ C:\Users\2005e\Projet Spécieux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\
 C:\Users\2005e\Projet Spécieux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.pdb
 C:\Users\2005e\Projet Spécieux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.genruntimeconfig.cache
 C:\Users\2005e\Projet Spécieux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\ref\Rappel_projets_speciaux.dll
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\bin\Debug\net8.0-windows\Rappel_projets_speciaux.exe
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\bin\Debug\net8.0-windows\Rappel_projets_speciaux.deps.json
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\bin\Debug\net8.0-windows\Rappel_projets_speciaux.runtimeconfig.json
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\bin\Debug\net8.0-windows\Rappel_projets_speciaux.dll
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\bin\Debug\net8.0-windows\Rappel_projets_speciaux.pdb
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux_MarkupCompile.cache
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux_MarkupCompile.lref
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.g.resources
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.AssemblyInfoInputs.cache
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.AssemblyInfo.cs
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.csproj.CoreCompileInputs.cache
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.sourcelink.json
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.dll
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\refint\Rappel_projets_speciaux.dll
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.pdb
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Rappel_projets_speciaux.genruntimeconfig.cache
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\ref\Rappel_projets_speciaux.dll
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\carey\Documents\_cegep\_Session7_a2026\developpement_sujets_speciaux\Rappel-Projets-Sp-ciaux\Rappel_projets_speciaux\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\VSBuilds\.files\Rappel_projets_speciaux\Rappel_projets_speciaux\AnyCPU\Debug\Rappel_projets_speciaux.exe
+C:\VSBuilds\.files\Rappel_projets_speciaux\Rappel_projets_speciaux\AnyCPU\Debug\Rappel_projets_speciaux.deps.json
+C:\VSBuilds\.files\Rappel_projets_speciaux\Rappel_projets_speciaux\AnyCPU\Debug\Rappel_projets_speciaux.runtimeconfig.json
+C:\VSBuilds\.files\Rappel_projets_speciaux\Rappel_projets_speciaux\AnyCPU\Debug\Rappel_projets_speciaux.dll
+C:\VSBuilds\.files\Rappel_projets_speciaux\Rappel_projets_speciaux\AnyCPU\Debug\Rappel_projets_speciaux.pdb

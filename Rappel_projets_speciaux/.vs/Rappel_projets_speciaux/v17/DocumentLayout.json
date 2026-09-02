@@ -1,22 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\",
+  "WorkspaceRootPath": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\2005e\\projet sp\u00E9cieux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\2005e\\projet sp\u00E9cieux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\rappel_projets_speciaux.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\rappel_projets_speciaux.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:rappel_projets_speciaux.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\2005e\\projet sp\u00E9cieux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\services\\nhldatajsonimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:services\\nhldatajsonimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\2005e\\projet sp\u00E9cieux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\data\\nhl-data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:data\\nhl-data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|c:\\users\\carey\\documents\\_cegep\\_session7_a2026\\developpement_sujets_speciaux\\rappel-projets-sp-ciaux\\rappel_projets_speciaux\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA636A2-324D-46ED-A9AE-093DB30A9495}|Rappel_projets_speciaux.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,86 +42,116 @@
       "DocumentGroups": [
         {
           "DockedWidth": 160,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Rappel_projets_speciaux",
-              "DocumentMoniker": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
-              "RelativeDocumentMoniker": "Rappel_projets_speciaux.csproj",
-              "ToolTip": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
-              "RelativeToolTip": "Rappel_projets_speciaux.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-08-27T20:38:06.596Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\App.xaml",
-              "RelativeDocumentMoniker": "App.xaml",
-              "ToolTip": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\App.xaml",
-              "RelativeToolTip": "App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-08-27T19:31:28.46Z",
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "Models\\Player.cs",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Models\\Player.cs",
+              "RelativeToolTip": "Models\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T13:08:45.234Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-08-27T18:33:36.255Z",
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "Models\\Team.cs",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Models\\Team.cs",
+              "RelativeToolTip": "Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T13:07:49.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rappel_projets_speciaux",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
+              "RelativeDocumentMoniker": "Rappel_projets_speciaux.csproj",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Rappel_projets_speciaux.csproj",
+              "RelativeToolTip": "Rappel_projets_speciaux.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-02T13:06:48.746Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\2005e\\Projet Sp\u00E9cieux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "NhlDataJsonImporter.cs",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Services\\NhlDataJsonImporter.cs",
+              "RelativeDocumentMoniker": "Services\\NhlDataJsonImporter.cs",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Services\\NhlDataJsonImporter.cs",
+              "RelativeToolTip": "Services\\NhlDataJsonImporter.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAlwC8AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-27T18:33:33.891Z"
+              "WhenOpened": "2026-09-02T13:05:28.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T12:56:25.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Services\\DataService.cs",
+              "RelativeToolTip": "Services\\DataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-02T12:55:40.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-27T18:33:36.255Z",
+              "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 108,
-          "SelectedChildIndex": -1,
+          "DockedWidth": 160,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "nhl-data.json",
+              "DocumentMoniker": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Data\\nhl-data.json",
+              "RelativeDocumentMoniker": "Data\\nhl-data.json",
+              "ToolTip": "C:\\Users\\carey\\Documents\\_cegep\\_Session7_a2026\\developpement_sujets_speciaux\\Rappel-Projets-Sp-ciaux\\Rappel_projets_speciaux\\Data\\nhl-data.json",
+              "RelativeToolTip": "Data\\nhl-data.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-02T13:15:06.698Z",
+              "EditorCaption": ""
             }
           ]
         }

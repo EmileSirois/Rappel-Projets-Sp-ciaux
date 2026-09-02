@@ -1,0 +1,13 @@
+<Project>
+	<PropertyGroup>
+		<!-- Racine globale (dossier au nom de la solution) -->
+		<BuildRoot>C:\VSBuilds\</BuildRoot>
+		<FilesFolder>.files</FilesFolder>
+		<!-- Tous les fichiers non-exe -->
+		<OutDir>$(BuildRoot)$(FilesFolder)\$(SolutionName)\$(MSBuildProjectName)\$(Platform)\$(Configuration)\</OutDir>
+		<IntDir>$(BuildRoot)$(FilesFolder)\$(SolutionName)\$(MSBuildProjectName)\_obj\$(Platform)\$(Configuration)\</IntDir>
+
+		<!-- Dossier des EXE -->
+		<ExeRoot>$(BuildRoot)apps\$(SolutionName)\$(MSBuildProjectName)\</ExeRoot>
+	</PropertyGroup>
+</Project>
